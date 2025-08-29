@@ -1,0 +1,106 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "doSomething",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "getData",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "readData",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "_data",
+						"type": "uint256"
+					}
+				],
+				"name": "storeData",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/DataStore2.sol": "DataStore2"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/DataStore1.sol": {
+			"keccak256": "0xe29ed8a379a2850aff40ab7d5af3e3d7c355ae56615bebd03f752956b0b6828d",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://b7368975939a8134d469fd2d3f5dfd8af123b91eb9d4514ba4e95fbf1fd98a3d",
+				"dweb:/ipfs/QmaPnN24j9RYXgMoLBk1V67bvVe4p1jiZnmbU3PH2Jqyah"
+			]
+		},
+		"contracts/DataStore2.sol": {
+			"keccak256": "0x09d60ae5ded1d30466deed94e39e0d7b56aaf0abeb0da3ea85b4a57b0102539b",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://0d01b93fe188343569e38d320aadce7d99ad3006b1db309ffd24b3052b7eda37",
+				"dweb:/ipfs/QmXHQUmEfGCE3p2rfeQoNw3vxm7iKM9KRj3SAVKRCJXhAy"
+			]
+		}
+	},
+	"version": 1
+}
