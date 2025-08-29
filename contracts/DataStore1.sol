@@ -11,7 +11,7 @@ contract DataStore1 {
 
     // Fungsi dasar untuk dioverride
     function doSomething() public virtual returns (string memory) {
-        return "Doing something in DataStore1";
+        return "Doing something in DataStore1d";
     }
 
     // Fungsi untuk baca data internal
